@@ -1,4 +1,4 @@
-FROM alpine:3.23.2
+FROM alpine:3.25.1
 
 RUN apk add --no-cache openssh
 # --no-cache added here: the first RUN had it, this one did not, so the apk
@@ -10,6 +10,7 @@ RUN apk add --no-cache \
     jq \
     screen \
     bash \
+    fish \
     curl \
     age \
     sops \
